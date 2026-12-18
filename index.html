@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRU JEWELS · Website Concepts</title>
+<link rel="icon" href="img/monogram.png">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#F3EFE9;--paper:#EAE3D9;--bronze:#9E7457;--ink:#2B1A12;--mut:#6F5A4A;--line:rgba(43,26,18,.13)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ivory);color:var(--ink);font-family:Jost,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.top{text-align:center;padding:80px 0 60px;border-bottom:1px solid var(--line)}
+.top img{width:70px;margin:0 auto 18px}
+.top .w{font-family:Cinzel;letter-spacing:.4em;color:var(--bronze);font-size:15px}
+.top h1{font-family:"Cormorant Garamond";font-weight:300;font-size:clamp(40px,5.4vw,74px);line-height:1.02;margin:24px 0 18px}
+.top p{max-width:640px;margin:0 auto;line-height:1.75;color:var(--mut)}
+.pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.pills span{border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:13px}
+.c{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center;padding:90px 0;border-bottom:1px solid var(--line)}
+.c:nth-child(even) .shots{order:2}
+.shots{position:relative;padding-bottom:40px}
+.shots .d{border-radius:12px;overflow:hidden;box-shadow:0 30px 60px rgba(43,26,18,.18);border:1px solid var(--line)}
+.shots .m{position:absolute;right:-18px;bottom:0;width:27%;border-radius:22px;overflow:hidden;border:6px solid #1b120d;box-shadow:0 20px 40px rgba(0,0,0,.3)}
+.c:nth-child(even) .shots .m{right:auto;left:-18px}
+.num{font-family:"Cormorant Garamond";font-size:20px;color:var(--bronze);font-style:italic}
+.c h2{font-family:"Cormorant Garamond";font-weight:300;font-size:clamp(36px,3.6vw,52px);line-height:1;margin:8px 0 14px}
+.mood{display:flex;gap:6px;margin-bottom:18px}
+.mood i{width:26px;height:26px;border-radius:50%;border:1px solid var(--line)}
+.c p{line-height:1.75;color:var(--mut)}
+.c ul{list-style:none;margin:20px 0;display:grid;gap:9px}
+.c li{padding-left:22px;position:relative;line-height:1.5;font-size:15px}
+.c li:before{content:"✦";position:absolute;left:0;color:var(--bronze);font-size:11px;top:4px}
+.best{background:var(--paper);padding:14px 18px;border-left:2px solid var(--bronze);font-size:14px;line-height:1.55;margin-bottom:24px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border:1px solid var(--ink);font-size:12px;letter-spacing:.18em;text-transform:uppercase;transition:.3s}
+.btn.s{background:var(--ink);color:var(--ivory)}
+.btn:hover{background:var(--bronze);border-color:var(--bronze);color:#fff}
+.note{padding:80px 0;text-align:center}
+.note h3{font-family:"Cormorant Garamond";font-weight:300;font-size:40px;margin-bottom:16px}
+.note p{max-width:640px;margin:0 auto;line-height:1.8;color:var(--mut)}
+footer{text-align:center;padding:30px;font-size:12px;letter-spacing:.14em;color:var(--mut);border-top:1px solid var(--line)}
+@media(max-width:900px){.c{grid-template-columns:1fr;gap:40px;padding:60px 0}.c:nth-child(even) .shots{order:0}.shots .m{right:-6px;width:30%}.c:nth-child(even) .shots .m{left:auto;right:-6px}}
+</style>
+</head>
+<body>
+<div class="top wrap">
+  <img src="img/monogram.png" alt=""><div class="w">TRU JEWELS</div>
+  <h1>Five directions<br>for your website</h1>
+  <p>Each concept is built with your own photos and logo. None of them show prices: every product leads straight to your WhatsApp, with the piece's name and code already typed in the message. Open them on your phone and your laptop, then pick the one that feels most like TRU JEWELS, or mix parts from several.</p>
+  <div class="pills"><span>No prices shown</span><span>Every enquiry goes to WhatsApp</span><span>Works on mobile</span><span>Your real photos</span></div>
+</div>
+
+<main class="wrap" id="list"></main>
+
+<div class="note wrap">
+  <h3>Mix &amp; match</h3>
+  <p>These are starting points. You can take the look of one concept and a feature from another, for example the Oxblood look with the Catalogue's wishlist, or the Maison homepage with the Design-Your-Own builder. Tell us which parts you like and the final site gets built around them.</p>
+</div>
+<footer>Prepared for TRU JEWELS · December 2026 · Concept previews, not yet live</footer>
+
+<script>
+const C=[
+ {id:'1-maison',name:'Maison',mood:['#F3EFE9','#D2C1B0','#9E7457','#2B1A12'],desc:'Quiet luxury in ivory and bronze, like a fine-jewellery house. Plenty of space, elegant serif type and your best photography up front.',feat:['Editorial homepage with your “purest form” line','Collections built around your Instagram highlights','“Recently Crafted” row, where each piece opens WhatsApp','The bespoke journey in 4 steps'],best:'Best if you want TRU JEWELS to feel like a premium, established jewellery house.'},
+ {id:'2-noir',name:'Oxblood Noir',mood:['#170B08','#4A1411','#662019','#C9A27A'],desc:'Dark, dramatic and rich, using the deep burgundy from your shoots. A full-screen slideshow, gold monogram and moody product photography.',feat:['Full-screen slideshow hero','Diamond Room: tap a shape to learn about it and ask on WhatsApp','Signature gallery with hover reveals','Private consultation form that goes to WhatsApp'],best:'Best for a bold, high-end look that stands out from other jewellers.'},
+ {id:'3-heritage',name:'Heritage Bridal',mood:['#F6EFE4','#5E1416','#B4874F','#1F4D3A'],desc:'Indian heritage for your kundan, polki and bridal work: arched jharokha frames, Hindi accents and a warm maroon and gold palette.',feat:['Arched bridal edit (rani haar, jhumkas, kada…)','Kundan and polki craft story','Trousseau planner: brides tick what they need and send the list on WhatsApp','Book a video viewing'],best:'Best if bridal and wedding orders are your main business.'},
+ {id:'4-catalogue',name:'WhatsApp Catalogue',mood:['#F5F1EB','#E7DCCD','#7A2A22','#1FAF5A'],desc:'A fast, app-like product catalogue made for phones. Customers filter, search, save favourites and ask prices in one tap.',feat:['Category filters and search across every design','Product page with gold, purity and diamond options','Wishlist: send all saved pieces in one WhatsApp message','Product codes so you know exactly what they mean'],best:'Best for turning browsers into WhatsApp leads; the most practical choice for sales.'},
+ {id:'5-atelier',name:'Design Your Own',mood:['#F4EFE6','#E4D9C6','#3B4529','#B48A5A'],desc:'Built around your custom work, in the olive green and sand from your shoots. Customers design their piece step by step and send it to you.',feat:['5-step design builder (piece, gold, stones, shape, occasion)','Live summary that sends the full spec to WhatsApp','Diamond guide (4Cs, natural vs lab-grown)','FAQ explaining why prices are shared personally'],best:'Best if most of your orders are customised; it does the first conversation for you.'},
+];
+document.getElementById('list').innerHTML=C.map((c,i)=>`<div class="c"><div class="shots"><a class="d" href="${c.id}/" target="_blank"><img src="previews/${c.id}-d.webp" alt="${c.name} desktop"></a><a class="m" href="${c.id}/" target="_blank"><img src="previews/${c.id}-m.webp" alt="${c.name} mobile"></a></div>
+<div><div class="num">Concept ${i+1}</div><h2>${c.name}</h2><div class="mood">${c.mood.map(m=>`<i style="background:${m}"></i>`).join('')}</div><p>${c.desc}</p><ul>${c.feat.map(f=>`<li>${f}</li>`).join('')}</ul><div class="best">${c.best}</div><div class="btns"><a class="btn s" href="${c.id}/" target="_blank">Open concept ${i+1}</a></div></div></div>`).join('');
+</script>
+</body>
+</html>

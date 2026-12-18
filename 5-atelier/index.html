@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRU JEWELS · Concept 5 · Design Your Own</title>
+<link rel="icon" href="../img/monogram.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Cinzel&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--olive:#3B4529;--olive2:#566241;--moss:#2A311D;--cream:#F4EFE6;--sand:#E4D9C6;--gold:#B48A5A;--ink:#211A12;--mut:#76695A;--line:rgba(33,26,18,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:"Inter Tight",sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.disp{font-family:Italiana,serif;font-weight:400}
+.eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--olive);color:var(--cream);padding:16px 28px;border-radius:99px;font-size:14px;font-weight:500;transition:.3s}
+.btn:hover{background:var(--moss)}
+.btn.ghost{background:none;border:1px solid currentColor}
+.btn svg{width:17px;height:17px;fill:currentColor}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;position:absolute;inset:0 0 auto;z-index:10;color:var(--cream)}
+.logo{display:flex;gap:12px;align-items:center;font-family:Cinzel;letter-spacing:.3em;font-size:14px}
+.logo img{width:34px;height:auto;filter:brightness(1.35)}
+header nav{display:flex;gap:28px;font-size:13px}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;background:var(--olive);color:var(--cream)}
+.hero .t{padding:150px 5vw 80px 6vw;display:flex;flex-direction:column;justify-content:center;gap:30px}
+.hero h1{font-family:Italiana;font-weight:400;font-size:clamp(50px,6.8vw,108px);line-height:.95}
+.hero p{font-size:18px;line-height:1.65;max-width:460px;opacity:.85}
+.hero .btn{background:var(--cream);color:var(--olive)}
+.hero .btn:hover{background:var(--sand)}
+.hero .im{position:relative;overflow:hidden}
+.hero .im img{animation:k 16s ease-in-out infinite alternate}
+@keyframes k{to{transform:scale(1.08)}}
+.stats{display:flex;gap:40px;margin-top:10px;flex-wrap:wrap}
+.stats b{display:block;font-family:Italiana;font-weight:400;font-size:34px}
+.stats span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+/* homes */
+.homes{padding:90px 0 90px 6vw;overflow:hidden}
+.homes .h{display:flex;justify-content:space-between;align-items:end;padding-right:6vw;margin-bottom:34px;gap:20px}
+.homes h2{font-family:Italiana;font-weight:400;font-size:clamp(34px,4vw,56px);line-height:1}
+.homes .row{display:flex;gap:18px;animation:slide 50s linear infinite;width:max-content}
+.homes .row:hover{animation-play-state:paused}
+.homes .row div{width:280px;aspect-ratio:4/5;border-radius:16px;overflow:hidden;flex:none}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* builder */
+.builder{background:var(--sand);padding:110px 6vw}
+.builder .top{text-align:center;max-width:700px;margin:0 auto 54px}
+.builder h2{font-family:Italiana;font-weight:400;font-size:clamp(40px,5vw,72px);line-height:1}
+.builder .top p{color:var(--mut);margin-top:16px;line-height:1.6}
+.bwrap{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:start}
+.steps{background:var(--cream);border-radius:24px;padding:34px}
+.prog{display:flex;gap:6px;margin-bottom:28px}
+.prog i{flex:1;height:3px;border-radius:3px;background:var(--line);transition:.4s}
+.prog i.on{background:var(--olive)}
+.q{display:none;animation:fade .5s}
+.q.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.q h3{font-family:Italiana;font-weight:400;font-size:34px;margin:6px 0 22px}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.o{border:1px solid var(--line);border-radius:16px;padding:18px 14px;text-align:left;transition:.25s;background:#fff;display:flex;flex-direction:column;gap:8px}
+.o:hover{border-color:var(--olive2)}
+.o.on{border-color:var(--olive);box-shadow:inset 0 0 0 1px var(--olive);background:#F7F6EE}
+.o svg{width:34px;height:34px;stroke:var(--olive);fill:none;stroke-width:1.2}
+.o b{font-weight:500;font-size:15px}
+.o small{font-size:12px;color:var(--mut);line-height:1.4}
+.sw{width:26px;height:26px;border-radius:50%;border:1px solid var(--line)}
+.sub{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin:24px 0 12px;font-weight:500}
+.nav{display:flex;justify-content:space-between;margin-top:30px}
+.nav button{padding:13px 24px;border-radius:99px;border:1px solid var(--line);font-weight:500}
+.nav .nx{background:var(--olive);color:var(--cream);border-color:var(--olive)}
+.nav button:disabled{opacity:.3;cursor:default}
+textarea{width:100%;border:1px solid var(--line);border-radius:14px;padding:14px;font:300 15px "Inter Tight";resize:vertical;min-height:90px;background:#fff}
+/* summary */
+.sum{position:sticky;top:24px;background:var(--moss);color:var(--cream);border-radius:24px;overflow:hidden}
+.sum .ph{aspect-ratio:4/3.2;position:relative}
+.sum .ph img{transition:opacity .5s}
+.sum .ph span{position:absolute;left:16px;top:16px;background:rgba(42,49,29,.75);backdrop-filter:blur(6px);padding:7px 12px;border-radius:99px;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.sum .in{padding:26px}
+.sum h4{font-family:Italiana;font-weight:400;font-size:30px;margin-bottom:14px}
+.sum dl{display:grid;grid-template-columns:auto 1fr;gap:9px 18px;font-size:14px;margin-bottom:22px}
+.sum dt{opacity:.6}
+.sum dd{text-align:right}
+.sum .btn{width:100%;justify-content:center;background:#25D366;color:#fff}
+.sum .btn:hover{background:#1fb457}
+.sum p{font-size:12px;opacity:.65;margin-top:12px;text-align:center;line-height:1.5}
+/* learn */
+section.learn{padding:120px 6vw}
+.learn .h{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px}
+.learn h2{font-family:Italiana;font-weight:400;font-size:clamp(36px,4.4vw,62px);line-height:1}
+.learn .h p{max-width:380px;color:var(--mut);line-height:1.6}
+.cs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.c{border-top:1px solid var(--ink);padding-top:22px}
+.c b{font-family:Italiana;font-weight:400;font-size:64px;color:var(--gold);line-height:1}
+.c h5{font-size:18px;font-weight:500;margin:12px 0 8px}
+.c p{color:var(--mut);line-height:1.6;font-size:14px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:70px}
+.vs div{border-radius:24px;padding:40px;background:#fff;border:1px solid var(--line)}
+.vs div:last-child{background:var(--olive);color:var(--cream)}
+.vs h3{font-family:Italiana;font-weight:400;font-size:38px;margin-bottom:18px}
+.vs li{list-style:none;padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+.vs div:last-child li{border-color:rgba(244,239,230,.2)}
+/* faq */
+.faq{max-width:860px;margin:0 auto;padding:0 6vw 120px}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{cursor:pointer;font-size:19px;font-weight:400;list-style:none;display:flex;justify-content:space-between}
+summary:after{content:"+";color:var(--gold);font-size:24px;line-height:1}
+details[open] summary:after{content:"−"}
+details p{color:var(--mut);line-height:1.7;margin-top:12px}
+footer{background:var(--moss);color:var(--sand);padding:70px 6vw 40px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end}
+footer .w{display:flex;gap:16px;align-items:center;font-family:Cinzel;letter-spacing:.3em}
+footer .w img{width:50px;height:auto}
+footer p{font-size:13px;opacity:.7;margin-top:14px}
+.reveal{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ header nav{display:none}.logo span{font-size:12px}
+ .hero{grid-template-columns:1fr}.hero .im{height:58vh;order:2}.hero .t{padding:110px 22px 50px}
+ .homes{padding:70px 0 70px 20px}.homes .h{flex-direction:column;align-items:start}.homes .row div{width:200px}
+ .builder{padding:80px 14px}.bwrap{grid-template-columns:1fr}.steps{padding:22px 16px}.opts{grid-template-columns:1fr 1fr;gap:8px}.o{padding:14px 12px}
+ .sum{position:static}
+ section.learn{padding:80px 22px}.learn .h{flex-direction:column;align-items:start}.cs{grid-template-columns:1fr 1fr;gap:26px 16px}.vs{grid-template-columns:1fr}.vs div{padding:28px}
+ .faq{padding:0 22px 80px}footer{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<svg style="display:none"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></symbol></svg>
+
+<header><a class="logo" href="#"><img src="../img/monogram.png" alt=""><span>TRU JEWELS</span></a><nav><a href="#design">Design Your Own</a><a href="#learn">Diamond Guide</a><a href="#faq">FAQ</a></nav></header>
+
+<div class="hero">
+  <div class="t">
+    <div class="eyebrow" style="color:var(--sand)">The TRU JEWELS Atelier</div>
+    <h1>Your piece,<br>designed with you.</h1>
+    <p>Choose the piece, the gold and the stones. We turn your idea into a design, share a personal quote on WhatsApp and craft it by hand.</p>
+    <div><a class="btn" href="#design">Start designing →</a></div>
+    <div class="stats"><div><b>22K·18K·14K</b><span>Hallmarked gold</span></div><div><b>Natural · Lab</b><span>Certified diamonds</span></div><div><b>Pan-India</b><span>Delivery</span></div></div>
+  </div>
+  <div class="im"><img src="../img/022.webp" alt=""></div>
+</div>
+
+<div class="homes">
+  <div class="h reveal"><h2>Another TRU JEWELS creation<br>finds its home</h2><a class="btn ghost" href="https://www.instagram.com/trujewels_/" target="_blank">See more on Instagram</a></div>
+  <div class="row" id="homes"></div>
+</div>
+
+<section class="builder" id="design">
+  <div class="top reveal"><div class="eyebrow">Design Your Own</div><h2 style="margin-top:14px">Five choices.<br>One piece that's yours.</h2><p>Not sure about something? Pick “help me choose” and we'll guide you on WhatsApp.</p></div>
+  <div class="bwrap">
+    <div class="steps">
+      <div class="prog" id="prog"></div>
+      <div id="qs"></div>
+      <div class="nav"><button id="bk">← Back</button><button class="nx" id="nx">Next →</button></div>
+    </div>
+    <aside class="sum">
+      <div class="ph"><img id="sImg" src="../img/101.webp" alt=""><span id="sTag">Your design</span></div>
+      <div class="in">
+        <h4>Your design</h4>
+        <dl id="sDl"></dl>
+        <a class="btn" id="sGo" target="_blank"><svg><use href="#wa"/></svg>Send design on WhatsApp</a>
+        <p>We'll reply with sketches, options and a personal quote. No prices online.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="learn" id="learn">
+  <div class="h reveal"><h2>The diamond guide</h2><p>Every TRU JEWELS diamond comes certified. Here's what those four letters on the certificate mean.</p></div>
+  <div class="cs">
+    <div class="c reveal"><b>Cut</b><h5>The sparkle</h5><p>How well a diamond reflects light. A well-cut diamond brings out maximum brilliance and fire.</p></div>
+    <div class="c reveal"><b>Colour</b><h5>The whiteness</h5><p>Graded D to Z. The less colour, the more light passes through the stone.</p></div>
+    <div class="c reveal"><b>Clarity</b><h5>The purity</h5><p>Tiny natural marks inside the stone. Most are invisible to the eye.</p></div>
+    <div class="c reveal"><b>Carat</b><h5>The size</h5><p>The weight of the diamond. The right shape can make it look bigger.</p></div>
+  </div>
+  <div class="vs reveal">
+    <div><h3>Natural diamonds</h3><ul><li>Formed in the earth over billions of years</li><li>Rare, with a heritage value</li><li>Certified for cut, colour, clarity and carat</li><li>Ideal for heirlooms and solitaires</li></ul></div>
+    <div><h3>Lab-grown diamonds</h3><ul><li>Same sparkle, chemistry and hardness</li><li>Larger look for the same budget</li><li>Certified the same way</li><li>Ideal for everyday and statement pieces</li></ul></div>
+  </div>
+</section>
+
+<div class="faq" id="faq">
+  <details open><summary>Why are there no prices on the website?</summary><p>Every TRU JEWELS piece is made to order. The price depends on your gold purity, the diamonds or gemstones you choose and your size, so we share a personal quote on WhatsApp.</p></details>
+  <details><summary>Can you recreate a design I've seen?</summary><p>Yes. Send us a photo or sketch on WhatsApp and we'll suggest how to make it yours.</p></details>
+  <details><summary>Is the gold hallmarked and the diamonds certified?</summary><p>Yes. All our jewellery is certified and hallmarked.</p></details>
+  <details><summary>Do you deliver outside my city?</summary><p>We deliver across India.</p></details>
+</div>
+
+<footer>
+  <div><div class="w"><img src="../img/monogram.png" alt="">TRU JEWELS</div><p>Exclusive Custom Jewellery · Diamonds · Kundan · Polki · Gemstones</p></div>
+  <a class="btn" style="background:#25D366" data-wa="Hi TRU JEWELS!"><svg><use href="#wa"/></svg>WhatsApp us</a>
+</footer>
+
+<script src="../shared/data.js"></script>
+<script>
+const $=s=>document.querySelector(s), im=n=>`../img/${String(n).padStart(3,'0')}.webp`;
+$('#homes').innerHTML=[4,101,20,56,10,27,103,71].concat([4,101,20,56,10,27,103,71]).map(n=>`<div><img loading="lazy" src="${im(n)}" alt=""></div>`).join('');
+const I={ring:'<circle cx="17" cy="21" r="10"/><path d="M13 11l4-6 4 6z"/>',ear:'<circle cx="17" cy="7" r="3"/><path d="M17 10v4M11 20a6 6 0 0 0 12 0l-6-6z"/>',neck:'<path d="M5 5c0 12 24 12 24 0"/><path d="M17 16l-3 4 3 5 3-5z"/>',brace:'<ellipse cx="17" cy="17" rx="13" ry="7"/><ellipse cx="17" cy="17" rx="9" ry="4"/>',pend:'<path d="M17 3v8"/><circle cx="17" cy="20" r="7"/><circle cx="17" cy="20" r="3"/>',band:'<ellipse cx="17" cy="17" rx="12" ry="12"/><ellipse cx="17" cy="17" rx="8" ry="8"/>'};
+const Q=[
+ {k:'piece',t:'What are we creating?',o:[['Ring','Solitaire, band or cocktail',I.ring,101],['Earrings','Studs, drops or jhumkas',I.ear,81],['Necklace','Choker, layered or bridal',I.neck,44],['Bracelet / Bangle','Tennis, kada or bangles',I.brace,27],['Pendant','Everyday to statement',I.pend,103],["Men's Band",'Rings and bracelets',I.band,4]]},
+ {k:'metal',t:'Choose your gold',o:[['Yellow Gold','Warm and classic','#E2B865'],['Rose Gold','Soft and romantic','#E7B19A'],['White Gold','Cool and modern','#E4E4E4']],sub:{k:'purity',t:'Purity',o:['22KT','18KT','14KT','Help me choose']}},
+ {k:'stone',t:'Choose your stones',o:[['Natural Diamonds','Certified, heirloom value'],['Lab-grown Diamonds','Same sparkle, gentler value'],['Polki / Kundan','Uncut, traditional'],['Emerald','Deep green'],['Ruby','Rich red'],['Sapphire','Blue or pink'],['Help me choose','We\'ll suggest options']]},
+ {k:'shape',t:'Pick a shape',o:[['Round'],['Oval'],['Cushion'],['Pear'],['Princess'],['Emerald cut'],['Marquise'],['Heart'],['Help me choose']]},
+ {k:'occasion',t:'Tell us a little more',o:[['Engagement'],['Wedding'],['Anniversary'],['Gift'],['Everyday'],['Just for me']],note:true},
+];
+const S={piece:'Ring',metal:'Yellow Gold',purity:'18KT',stone:'Natural Diamonds',shape:'Cushion',occasion:'Engagement',note:''}; let step=0;
+$('#prog').innerHTML=Q.map(()=>'<i></i>').join('');
+$('#qs').innerHTML=Q.map((q,i)=>`<div class="q" data-i="${i}"><div class="eyebrow">Step ${i+1} of ${Q.length}</div><h3>${q.t}</h3><div class="opts">${q.o.map(o=>`<button class="o" data-k="${q.k}" data-v="${o[0]}">${o[2]&&o[2][0]==='<'?`<svg viewBox="0 0 34 34">${o[2]}</svg>`:o[2]?`<span class="sw" style="background:${o[2]}"></span>`:''}<b>${o[0]}</b>${o[1]?`<small>${o[1]}</small>`:''}</button>`).join('')}</div>${q.sub?`<div class="sub">${q.sub.t}</div><div class="opts">${q.sub.o.map(v=>`<button class="o" data-k="${q.sub.k}" data-v="${v}"><b>${v}</b></button>`).join('')}</div>`:''}${q.note?`<div class="sub">Anything else? (optional)</div><textarea id="note" placeholder="Ring size, a design you love, your timeline… You can also send reference photos in the chat."></textarea>`:''}</div>`).join('');
+document.querySelectorAll('.o').forEach(b=>b.onclick=()=>{S[b.dataset.k]=b.dataset.v;sync()});
+$('#note').oninput=e=>{S.note=e.target.value;sync()};
+function sync(){
+ document.querySelectorAll('.o').forEach(b=>b.classList.toggle('on',S[b.dataset.k]===b.dataset.v));
+ document.querySelectorAll('.q').forEach(q=>q.classList.toggle('on',+q.dataset.i===step));
+ document.querySelectorAll('#prog i').forEach((p,i)=>p.classList.toggle('on',i<=step));
+ $('#bk').disabled=step===0;$('#nx').textContent=step===Q.length-1?'Done ✓':'Next →';
+ const p=Q[0].o.find(o=>o[0]===S.piece);$('#sImg').src=im(p[3]);$('#sTag').textContent=S.piece;
+ const rows=[['Piece',S.piece],['Gold',`${S.purity} ${S.metal}`],['Stones',S.stone],['Shape',S.shape],['Occasion',S.occasion]];
+ $('#sDl').innerHTML=rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('');
+ $('#sGo').href=TJ.waLink(`Hi TRU JEWELS, I'd like to design a custom piece:\n• Piece: ${S.piece}\n• Gold: ${S.purity} ${S.metal}\n• Stones: ${S.stone}\n• Shape: ${S.shape}\n• Occasion: ${S.occasion}${S.note?`\n• Notes: ${S.note}`:''}\nCould you share designs and a quote?`);
+}
+$('#nx').onclick=()=>{if(step<Q.length-1){step++;sync()}else $('#sGo').scrollIntoView({behavior:'smooth',block:'center'})};
+$('#bk').onclick=()=>{if(step>0){step--;sync()}};
+sync();
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=TJ.waLink(a.dataset.wa);a.target='_blank'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

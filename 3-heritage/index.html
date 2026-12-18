@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRU JEWELS · Concept 3 · Heritage Bridal</title>
+<link rel="icon" href="../img/monogram.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400&family=Tiro+Devanagari+Hindi&family=Mulish:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--silk:#F6EFE4;--silk2:#EFE3D1;--maroon:#5E1416;--maroon2:#7A1E1E;--gold:#B4874F;--gold2:#D9B77E;--ink:#2A1510;--emer:#1F4D3A;--line:rgba(180,135,79,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--silk);color:var(--ink);font-family:Mulish,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.hi{font-family:"Tiro Devanagari Hindi",serif;color:var(--gold)}
+.eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:600}
+h2{font-family:Marcellus;font-weight:400;font-size:clamp(34px,4.2vw,60px);line-height:1.08;color:var(--maroon)}
+.btn{display:inline-flex;gap:10px;align-items:center;background:var(--maroon);color:var(--silk);padding:16px 30px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;transition:.3s;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--maroon2)}
+.btn.line{background:none;border:1px solid var(--maroon);color:var(--maroon)}
+.btn.line:hover{background:var(--maroon);color:var(--silk)}
+.btn svg{width:16px;height:16px;fill:currentColor}
+.orn{display:flex;align-items:center;gap:14px;justify-content:center;color:var(--gold)}
+.orn:before,.orn:after{content:"";height:1px;width:70px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn:after{transform:scaleX(-1)}
+/* top */
+.top{background:var(--maroon);color:var(--gold2);text-align:center;font-size:11px;letter-spacing:.3em;text-transform:uppercase;padding:9px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;border-bottom:1px solid var(--line);background:var(--silk);position:sticky;top:0;z-index:20}
+header nav{display:flex;gap:32px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.logo{display:flex;align-items:center;gap:14px}
+.logo img{width:40px;height:auto}
+.logo span{font-family:Marcellus;letter-spacing:.3em;font-size:17px;color:var(--maroon)}
+/* hero */
+.hero{padding:70px 5vw 90px;text-align:center;background:radial-gradient(ellipse at top,var(--silk2),var(--silk) 70%)}
+.hero .kicker{font-family:"Tiro Devanagari Hindi";font-size:30px;color:var(--gold)}
+.hero h1{font-family:Marcellus;font-weight:400;font-size:clamp(42px,6vw,92px);color:var(--maroon);line-height:1.02;margin:10px 0 18px}
+.hero p.sub{font-family:"Cormorant Garamond";font-style:italic;font-size:clamp(19px,2vw,26px);color:#6b4a35;max-width:640px;margin:0 auto 40px}
+.arches{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:26px;align-items:end;max-width:1180px;margin:0 auto 46px}
+.arch{position:relative;aspect-ratio:3/4.4;border-radius:999px 999px 0 0;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 0 0 9px var(--silk),0 0 0 10px var(--line)}
+.arch.big{aspect-ratio:3/4.2}
+.arch img{transition:transform 1.6s}
+.arch:hover img{transform:scale(1.06)}
+.arches .arch:nth-child(1),.arches .arch:nth-child(3){margin-bottom:40px}
+/* promise band */
+.band{background:var(--maroon);color:var(--silk);display:grid;grid-template-columns:repeat(4,1fr)}
+.band div{padding:34px 20px;text-align:center;border-right:1px solid rgba(217,183,126,.25)}
+.band div:last-child{border:0}
+.band b{display:block;font-family:Marcellus;font-weight:400;font-size:20px;color:var(--gold2);margin-bottom:6px}
+.band span{font-size:12px;letter-spacing:.12em;opacity:.85}
+section{padding:120px 5vw}
+.center{text-align:center;max-width:760px;margin:0 auto 64px}
+.center p{line-height:1.85;color:#6b4a35;margin-top:18px}
+/* edit */
+.edit{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.e{display:block;text-align:center}
+.e .arch{aspect-ratio:3/4.3;box-shadow:0 0 0 1px var(--line)}
+.e h3{font-family:Marcellus;font-weight:400;font-size:22px;color:var(--maroon);margin-top:20px}
+.e .h{font-family:"Tiro Devanagari Hindi";color:var(--gold);font-size:17px}
+.e small{display:block;margin-top:8px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+/* craft */
+.craft{background:var(--ink);color:var(--silk);display:grid;grid-template-columns:1fr 1fr;padding:0}
+.craft .ph{min-height:760px}
+.craft .txt{padding:110px 6vw;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.craft h2{color:var(--gold2)}
+.craft .row{display:grid;grid-template-columns:54px 1fr;gap:18px;border-top:1px solid rgba(217,183,126,.25);padding-top:22px}
+.craft .row b{font-family:"Tiro Devanagari Hindi";font-weight:400;color:var(--gold2);font-size:28px}
+.craft h4{font-family:Marcellus;font-weight:400;font-size:21px;color:var(--gold2);margin-bottom:6px}
+.craft p{color:#cdb9a3;line-height:1.75;font-size:15px}
+/* trousseau */
+.tr{display:grid;grid-template-columns:1.1fr 1fr;gap:5vw;align-items:start}
+.tr .pick{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:30px 0}
+.tr label{display:flex;gap:12px;align-items:center;border:1px solid var(--line);padding:16px 18px;cursor:pointer;transition:.25s;background:#fffaf3}
+.tr label:hover{border-color:var(--maroon)}
+.tr input[type=checkbox]{accent-color:var(--maroon);width:17px;height:17px}
+.tr label.on{background:var(--maroon);color:var(--silk);border-color:var(--maroon)}
+.tr label .hi{font-size:15px;margin-left:auto}
+.tr label.on .hi{color:var(--gold2)}
+.tr .f{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:26px}
+.tr .f input,.tr .f select{padding:15px;border:1px solid var(--line);background:#fffaf3;font:300 15px Mulish;color:var(--ink);width:100%}
+.tr .note{font-size:12px;color:#8a6b55;margin-top:14px}
+.tr .side{position:sticky;top:110px}
+.tr .side .arch{aspect-ratio:3/3.8}
+/* stories / insta */
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.ig a{aspect-ratio:3/4;overflow:hidden;border-radius:200px 200px 0 0}
+.ig img{transition:.6s}.ig a:hover img{transform:scale(1.06)}
+footer{background:var(--maroon);color:var(--silk);text-align:center;padding:80px 5vw 40px}
+footer img{width:64px;height:auto;margin:0 auto 14px}
+footer .w{font-family:Marcellus;letter-spacing:.34em;font-size:20px;color:var(--gold2)}
+footer p{margin-top:14px;opacity:.8;font-size:13px;letter-spacing:.1em}
+footer .btn{background:var(--gold2);color:var(--maroon);margin-top:34px}
+.float{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.float svg{width:28px;height:28px;fill:#fff}
+.reveal{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ header nav{display:none}.logo span{font-size:14px}
+ .hero{padding:44px 18px 60px}.arches{gap:10px}.arches .arch:nth-child(1),.arches .arch:nth-child(3){margin-bottom:20px}
+ .arch{box-shadow:0 0 0 1px var(--line),0 0 0 4px var(--silk),0 0 0 5px var(--line)}
+ .band{grid-template-columns:1fr 1fr}.band div:nth-child(2){border-right:0}.band div{border-bottom:1px solid rgba(217,183,126,.25)}
+ section{padding:80px 20px}
+ .edit{grid-template-columns:1fr 1fr;gap:16px}.e h3{font-size:18px}
+ .craft{grid-template-columns:1fr}.craft .ph{min-height:60vh}.craft .txt{padding:70px 22px}
+ .tr{grid-template-columns:1fr}.tr .side{display:none}.tr .pick{grid-template-columns:1fr 1fr;gap:8px}.tr label{padding:13px 12px;font-size:14px}.tr label .hi{display:none}
+ .ig{grid-template-columns:repeat(3,1fr)}
+ .top{font-size:9px;letter-spacing:.18em}.top .x{display:none}.tr .f{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<svg style="display:none"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></symbol></svg>
+
+<div class="top">Certified &amp; Hallmarked · Pan-India Delivery<span class="x"> · Video viewings on WhatsApp</span></div>
+<header>
+  <a class="logo" href="#"><img src="../img/monogram.png" alt=""><span>TRU JEWELS</span></a>
+  <nav><a href="#edit">Bridal Edit</a><a href="#craft">Our Craft</a><a href="#trousseau">Plan Your Trousseau</a></nav>
+  <a class="btn line" data-wa="Namaste TRU JEWELS, I'd like to see your bridal jewellery." style="padding:11px 18px"><svg><use href="#wa"/></svg>Enquire</a>
+</header>
+
+<div class="hero">
+  <div class="kicker reveal">शृंगार</div>
+  <h1 class="reveal">Heirlooms, made for you</h1>
+  <p class="sub reveal">Kundan, polki and diamonds, crafted by hand for the brides, mothers and families who wear them for generations.</p>
+  <div class="arches reveal">
+    <div class="arch"><img src="../img/080.webp" alt=""></div>
+    <div class="arch big"><img src="../img/085.webp" alt=""></div>
+    <div class="arch"><img src="../img/062.webp" alt=""></div>
+  </div>
+  <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+    <a class="btn" data-wa="Namaste TRU JEWELS, I'd like to book a bridal video viewing."><svg><use href="#wa"/></svg>Book a Video Viewing</a>
+    <a class="btn line" href="#edit">See the Bridal Edit</a>
+  </div>
+</div>
+
+<div class="band">
+  <div><b>Kundan &amp; Polki</b><span>Uncut diamond heirlooms</span></div>
+  <div><b>22K · 18K · 14K</b><span>Hallmarked gold</span></div>
+  <div><b>Made to Order</b><span>Customised to your outfit</span></div>
+  <div><b>Pan-India</b><span>Insured delivery</span></div>
+</div>
+
+<section id="edit">
+  <div class="center reveal"><div class="orn">✦</div><h2 style="margin-top:18px">The Bridal Edit</h2><p>Every design can be re-imagined in your colours, from ruby and emerald drops to pearls, and matched to your lehenga.</p></div>
+  <div class="edit" id="ed"></div>
+</section>
+
+<div class="craft" id="craft">
+  <div class="ph"><img src="../img/030.webp" alt=""></div>
+  <div class="txt reveal">
+    <div class="eyebrow" style="color:var(--gold2)">Our Craft</div>
+    <h2>Culture &amp; origins,<br>set by hand</h2>
+    <div class="row"><b>कुं</b><div><h4>Kundan</h4><p>Gemstones set into pure gold foil, the Mughal-era craft that gives bridal jewellery its royal glow.</p></div></div>
+    <div class="row"><b>पो</b><div><h4>Polki</h4><p>Uncut, unfaceted diamonds in their natural form. Each one is unique, so no two pieces are ever alike.</p></div></div>
+    <div class="row"><b>ही</b><div><h4>Diamonds &amp; Gemstones</h4><p>Certified diamonds, emeralds, rubies and sapphires, natural or lab-grown, chosen with you.</p></div></div>
+  </div>
+</div>
+
+<section id="trousseau">
+  <div class="tr">
+    <div class="reveal">
+      <div class="eyebrow">Plan Your Trousseau</div>
+      <h2 style="margin-top:16px">Tell us what you need.<br>We'll design the rest.</h2>
+      <div class="pick" id="pick"></div>
+      <div class="f"><input id="nm" placeholder="Your name"><input id="dt" placeholder="Wedding month (e.g. Feb 2027)"></div>
+      <a class="btn" id="send" href="#"><svg><use href="#wa"/></svg>Send my list on WhatsApp</a>
+      <p class="note">Your list opens in WhatsApp, ready to send. We reply with designs and a personal quote.</p>
+    </div>
+    <div class="side reveal"><div class="arch"><img src="../img/011.webp" alt=""></div></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="center reveal"><div class="orn">✦</div><h2 style="margin-top:18px">From our Instagram</h2></div>
+  <div class="ig" id="ig"></div>
+</section>
+
+<footer>
+  <img src="../img/monogram.png" alt=""><div class="w">TRU JEWELS</div>
+  <p>Exclusive Custom Jewellery · Diamonds · Kundan · Polki · Gemstones</p>
+  <a class="btn" data-wa="Namaste TRU JEWELS!"><svg><use href="#wa"/></svg>Chat with us</a>
+  <p style="margin-top:40px;font-size:11px;opacity:.6">© TRU JEWELS</p>
+</footer>
+<a class="float" data-wa="Namaste TRU JEWELS!" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script src="../shared/data.js"></script>
+<script>
+const $=s=>document.querySelector(s), im=n=>`../img/${String(n).padStart(3,'0')}.webp`;
+const ED=[["Polki Bridal Necklace","रानी हार",85,"TJ-N02"],["Kundan Choker","चोकर",80,"TJ-N03"],["Polki Jhumkas","झुमका",81,"TJ-E01"],["Kundan Kada","कड़ा",36,"TJ-B01"],["Pearl Choker","मोती",38,"TJ-N05"],["Emerald Polki Set","पन्ना",52,"TJ-N08"],["Diamond Jhumkas","झुमके",19,"TJ-E02"],["Polki Cocktail Ring","अंगूठी",84,"TJ-R03"]];
+$('#ed').innerHTML=ED.map(e=>`<a class="e reveal" target="_blank" href="${TJ.waLink(`Namaste TRU JEWELS, I'd like details of the ${e[0]} (${e[3]}).`)}"><div class="arch"><img loading="lazy" src="${im(e[2])}" alt="${e[0]}"></div><div class="h" style="margin-top:18px">${e[1]}</div><h3 style="margin-top:4px">${e[0]}</h3><small>Enquire</small></a>`).join('');
+const P=[["Rani Haar","रानी हार"],["Choker","चोकर"],["Jhumkas","झुमके"],["Maang Tikka","मांग टीका"],["Bangles / Kada","कड़ा"],["Haathphool","हाथफूल"],["Nath","नथ"],["Engagement Ring","अंगूठी"]];
+$('#pick').innerHTML=P.map(p=>`<label><input type="checkbox" value="${p[0]}">${p[0]}<span class="hi">${p[1]}</span></label>`).join('');
+document.querySelectorAll('#pick input').forEach(c=>c.onchange=()=>{c.parentElement.classList.toggle('on',c.checked);upd()});
+function upd(){const l=[...document.querySelectorAll('#pick input:checked')].map(c=>c.value);
+ $('#send').href=TJ.waLink(`Namaste TRU JEWELS, I'm ${$('#nm').value||'planning my wedding'}${$('#dt').value?`, wedding in ${$('#dt').value}`:''}. I'm looking for: ${l.length?l.join(', '):'bridal jewellery'}. Could you share designs?`);$('#send').target='_blank'}
+['#nm','#dt'].forEach(s=>$(s).oninput=upd);upd();
+$('#ig').innerHTML=[11,64,24,66,47,25].map(n=>`<a target="_blank" href="${TJ.insta}"><img loading="lazy" src="${im(n)}" alt=""></a>`).join('');
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=TJ.waLink(a.dataset.wa);a.target='_blank'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
